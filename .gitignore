@@ -1,0 +1,13 @@
+# Environment & secrets (e.g., push notification keys)
+.env
+.env.local
+
+# OS generated files
+.DS_Store
+Thumbs.db
+*:Zone.Identifier
+
+# Editor directories
+.vscode/
+.idea/
+*.sublime-workspace
