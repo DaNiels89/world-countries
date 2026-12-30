@@ -1,0 +1,40 @@
+:root {
+  color-scheme: light dark;
+  --bg: light-dark(#f2f4f8, #12141a);
+  --card: light-dark(#ffffff, #1d2029);
+  --text: light-dark(#1f2330, #e8eaf0);
+  --accent: light-dark(#2563eb, #7aa2ff);
+}
+
+body {
+  font-family: system-ui, sans-serif;
+  max-inline-size: 30rem;
+  margin-inline: auto;
+  padding-inline: 1rem;
+  background: var(--bg);
+  color: var(--text);
+}
+
+#country-list {
+  list-style: none;
+  padding: 0;
+
+  li {
+    background: var(--card);
+    border-inline-start: 0.4rem solid var(--accent);
+    border-radius: 0.75rem;
+    box-shadow: 0 4px 12px rgb(0 0 0 / 0.1);
+    padding-block: 0.25rem;
+    padding-inline: 1.25rem;
+    margin-block-end: 1rem;
+  }
+
+  h2 {
+    color: var(--accent);
+    margin-block-end: 0.5rem;
+  }
+
+  p {
+    margin-block: 0.25rem 0.75rem;
+  }
+}
