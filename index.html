@@ -3,13 +3,28 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Document</title>
+  <title>World Countries</title>
   <link rel="stylesheet" href="style.css">
-  <script src="countries.js" defer></script>
+  <script src="stats.js" defer></script>
+  <script src="continents.js" defer></script>
   <script src="app.js" defer></script>
 </head>
 <body>
   <h1>World Countries</h1>
-  <ul id="country-list"></ul>
+
+  <nav id="menu">
+    <button data-view="quiz">Quiz</button>
+    <button data-view="stats">Statistics</button>
+    <button data-view="continents">Continents &amp; Countries</button>
+  </nav>
+
+  <section id="quiz">
+    <img id="flag" alt="Flag to guess" width="240" height="160">
+    <p id="question"></p>
+    <div id="options"></div>
+  </section>
+
+  <section id="stats" hidden></section>
+  <section id="continents" hidden></section>
 </body>
 </html>
